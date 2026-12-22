@@ -11,7 +11,7 @@
     "prepare": "vp config"
   },
   "devDependencies": {
-    "typescript": "~6.0.3",
+    "typescript": "~7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
