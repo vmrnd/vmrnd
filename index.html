@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <!-- Font files are fetched cross-origin, so the connection must be opened with CORS. -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    x
+
     <!--
       Loads Noto Sans weights 400 (normal) and 700 (bold).
       display=swap shows a fallback font immediately, then swaps in Noto Sans once loaded.
@@ -53,7 +53,7 @@
             </p>
             <!-- These links jump to the matching section ids below. -->
             <nav aria-label="Sections">
-              <ol class="facets" aria-label="The three facets of vmrnd">
+              <ol class="facets" aria-label="The four facets of vmrnd">
                 <li>
                   <a href="#music-interfaces">
                     <span class="facets__index">1</span> Music interfaces
@@ -69,13 +69,16 @@
                     <span class="facets__index">3</span> Audio-visual systems
                   </a>
                 </li>
+                <li>
+                  <a href="#music-lessons"> <span class="facets__index">4</span> Music lessons </a>
+                </li>
               </ol>
             </nav>
             <p class="intro__contact"><a href="#contact">Contact</a></p>
           </section>
         </header>
 
-        <!-- Right column: the three facets of vmrnd, followed by contact details. -->
+        <!-- Right column: the four facets of vmrnd, followed by contact details. -->
         <main class="content">
           <!-- 1. Music interfaces: macropad hardware and the OrthoPlay product. -->
           <section class="project" id="music-interfaces" aria-labelledby="macropads-title">
@@ -259,6 +262,30 @@
               Max/MSP, RNBO and TouchDesigner experiments for audio-reactive visuals and interactive
               experiences
             </p>
+          </section>
+
+          <!-- 4. Music lessons: bass, guitar and piano lessons with a portrait photo. -->
+          <section class="project" id="music-lessons" aria-labelledby="lessons-title">
+            <p class="project__index">04 / Music lessons</p>
+            <h2 id="lessons-title">Bass, Guitar &amp; Piano Lessons</h2>
+            <div class="lesson">
+              <img
+                class="project__media project__media--portrait"
+                src="/images/bass.jpg"
+                alt="A bassist playing a pale green electric bass guitar"
+                width="1280"
+                height="1920"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <p>
+                  Bass, guitar and piano lessons for all levels, from first notes to playing in a
+                  band. Lessons are shaped around the music you want to play.
+                </p>
+                <p>Get in touch for availability and rates.</p>
+              </div>
+            </div>
           </section>
 
           <!-- Contact links and handles. -->

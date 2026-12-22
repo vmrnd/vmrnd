@@ -245,6 +245,18 @@ img {
   margin-top: 15px;
 }
 
+/* Music lessons: portrait photo beside the copy. */
+.lesson {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.project__media--portrait {
+  aspect-ratio: 2 / 3;
+}
+
 /* Workshop photo gallery: landscape 3:2 crops in a two-column grid. */
 .project__gallery img {
   display: block;
@@ -338,6 +350,10 @@ img {
 
   .project__media-grid--three {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lesson {
+    grid-template-columns: 1fr;
   }
 
   .partners__grid {
